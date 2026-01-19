@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <title>dinchanxyz - Câu lạc bộ THPT Chợ Đồn</title>
+    <style>
+        body {
+            font-family: Arial, Helvetica, sans-serif;
+            margin: 0;
+            background-color: #f4f6f8;
+        }
+
+        header {
+            background-color: #1e90ff;
+            color: white;
+            padding: 20px;
+            text-align: center;
+        }
+
+        nav {
+            background-color: #004aad;
+            padding: 10px;
+            text-align: center;
+        }
+
+        nav a {
+            color: white;
+            margin: 0 15px;
+            text-decoration: none;
+            font-weight: bold;
+        }
+
+        nav a:hover {
+            text-decoration: underline;
+        }
+
+        section {
+            padding: 30px;
+            max-width: 1000px;
+            margin: auto;
+            background: white;
+            margin-top: 20px;
+            border-radius: 8px;
+        }
+
+        h2 {
+            color: #004aad;
+        }
+
+        .links a {
+            display: block;
+            margin: 8px 0;
+            color: #1e90ff;
+        }
+
+        footer {
+            background-color: #004aad;
+            color: white;
+            text-align: center;
+            padding: 15px;
+            margin-top: 30px;
+        }
+    </style>
+</head>
+<body>
+
+<header>
+    <h1>DINHCHANXYZ</h1>
+    <p>Trang web Câu lạc bộ Trường THPT Chợ Đồn</p>
+</header>
+
+<nav>
+    <a href="#gioithieu">Giới thiệu</a>
+    <a href="#hoatdong">Hoạt động</a>
+    <a href="#lienket">Liên kết</a>
+    <a href="#lienhe">Liên hệ</a>
+</nav>
+
+<section id="gioithieu">
+    <h2>Giới thiệu</h2>
+    <p>
+        dinhchanxyz là trang web đại diện cho Câu lạc bộ THPT Chợ Đồn,
+        nơi học sinh giao lưu, học tập và phát triển kỹ năng toàn diện.
+        
+    </p>
+    <img src="https://scontent.fhan4-5.fna.fbcdn.net/v/t39.30808-6/471399363_993372119486844_4546874269451041896_n.jpg?_nc_cat=102&ccb=1-7&_nc_sid=cc71e4&_nc_ohc=v-y7CLXS0GoQ7kNvwGWM5vf&_nc_oc=Adm5Hnc4suDveW62ltWGo5WZnlwYdPxbYVPOqvAV2RZxqAELzhqFDKIEZH_iAIaQBE0&_nc_zt=23&_nc_ht=scontent.fhan4-5.fna&_nc_gid=J-tEO5-dWSwruiVOZlYdgQ&oh=00_AfogFUWsJF0Kdqaf-I_e6ytIWPkjp2n_dRQZn5RtP-ffnA&oe=696F7463 alt"> 
+</section>
+
+<section id="hoatdong">
+    <h2>Hoạt động</h2>
+    <ul>
+        <li>Sinh hoạt câu lạc bộ</li>
+        <li>Hoạt động văn nghệ – thể thao</li>
+        <li>Tình nguyện vì cộng đồng</li>
+        <li>Hỗ trợ học tập & kỹ năng sống</li>
+    </ul>
+</section>
+
+<section id="lienket">
+    <h2>Liên kết</h2>
+    <div class="links">
+        <a href="https://www.facebook.com/thptCDcfss" target="_blank">🌐 FB của trường tôi</a>
+        <a href="https://www.facebook.com/thptCDcfss#" target="_blank">💬 Mess của trường tôi</a>
+        <a href="https://www.facebook.com/long.thuy.7587" target="_blank">👩 Cô thuỳ có thể hỗ trợ các bạn trong việc làm đơn thi vào cấp 3</a>
+    </div>
+</section>
+
+<section id="lienhe">
+    <h2>Liên hệ</h2>
+    <a href="dinhchan277@gmail.com" target="_blank">         
+ 📧 Email của tôi
+    <p>Địa chỉ: Trường THPT Chợ Đồn, Phường Bắc Kạn, Tỉnh Thái Nguyên</p>
+</section>
+
+<footer>
+    <p>© 2026 dinhchanxyz | THPT Chợ Đồn</p>
+</footer>
+
+</body>
+</html>
